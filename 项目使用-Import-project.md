@@ -16,7 +16,7 @@ HDCommonTools contains the following documents, the use of import documents can 
 |HDCommonTools+SystemInfo|手机系统信息及项目信息函数 system information and project information function|
 |HDCommonTools+Appstore|appstore相关操作函数 Appstore related operating function|
 |HDCommonTools+Encrypt|加密解密相关操作函数 Encryption and decryption related operating function|
-
+|HDCommonTools+Date|时间相关操作函数 date related operating function|
 
 ## 导入项目 Import project
 
