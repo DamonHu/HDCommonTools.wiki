@@ -48,8 +48,8 @@ Note: in the score, if you select `kHDScoreTypeInApp`, will automatically pop up
 [[HDCommonTools sharedHDCommonTools] giveScoreWithAppleID:@"1193575039" withType:kHDScoreTypeInAppStore];
 
 //应用内弹出appstore介绍 Force the score pop-up window in app
-[[HDCommonTools sharedHDCommonTools] jumpStoreWithAppleID:@"1193575039" withType:kHDJumpStoreTypeInApp];
+[[HDCommonTools sharedHDCommonTools] openAppStoreWithAppleID:@"1193575039" withType:kHDJumpStoreTypeInApp];
 
 //跳转到appstore看介绍 Jump to the appstore to see the introduction
-[[HDCommonTools sharedHDCommonTools] jumpStoreWithAppleID:@"1193575039" withType:kHDJumpStoreTypeInAppStore];                    
+[[HDCommonTools sharedHDCommonTools] openAppStoreWithAppleID:@"1193575039" withType:kHDJumpStoreTypeInAppStore];                    
 ```
