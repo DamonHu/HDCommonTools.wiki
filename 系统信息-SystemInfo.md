@@ -10,13 +10,13 @@ In this document, all the data can be obtained through the corresponding singlet
 ```
 ///软件版本
 //the AppVersion
-[[HDCommonTools sharedHDCommonTools] getAppVersion];
+[[HDCommonTools sharedHDCommonTools] getAppVersionStr];
 
 ///获取系统语言
 //Get the system language
-[[HDCommonTools sharedHDCommonTools] getIOSLanguage];
+[[HDCommonTools sharedHDCommonTools] getIOSLanguageStr];
 
 ///系统的ios版本
 //The IOS version of the system
-[[HDCommonTools sharedHDCommonTools] getIOSVersion];
+[[HDCommonTools sharedHDCommonTools] getIOSVersionStr];
 ```
